@@ -1,6 +1,10 @@
 metadata:
-  last_updated: '2026-11-27'
+  last_updated: '2026-12-02'
 papers:
+  _Wjx1T0AAAAJ:2osOgNQ5qMEC:
+    citations: 0
+    title: Quantum Oracle Distribution Switching and Applications to Falcon and Ring Signatures
+    year: Unknown Year
   _Wjx1T0AAAAJ:9yKSN-GCB0IC:
     citations: 2
     title: edaBits in the Exponent (edaBitE) and Issuer-Hiding Blind Signatures from ML-DSA and VOLE-in-the-Head
