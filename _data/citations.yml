@@ -1,16 +1,16 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-16'
 papers:
   _Wjx1T0AAAAJ:2osOgNQ5qMEC:
     citations: 0
     title: Quantum Oracle Distribution Switching and Applications to Falcon and Ring Signatures
     year: '2026'
   _Wjx1T0AAAAJ:9yKSN-GCB0IC:
-    citations: 2
+    citations: 4
     title: edaBits in the Exponent (edaBitE) and Issuer-Hiding Blind Signatures from ML-DSA and VOLE-in-the-Head
     year: '2026'
   _Wjx1T0AAAAJ:d1gkVwhDpl0C:
-    citations: 7
+    citations: 8
     title: Concretely Efficient Blind Signatures Based on VOLE-in-the-Head Proofs and the MAYO Trapdoor.
     year: '2026'
   _Wjx1T0AAAAJ:u-x6o8ySG0sC:
@@ -18,6 +18,6 @@ papers:
     title: "qFALL\u2013rapid prototyping of lattice-based cryptography"
     year: '2026'
   _Wjx1T0AAAAJ:u5HHmVD_uO8C:
-    citations: 3
+    citations: 4
     title: Quantum Oracle Distribution Switching and its Applications to Fully Anonymous Ring Signatures
     year: '2026'
