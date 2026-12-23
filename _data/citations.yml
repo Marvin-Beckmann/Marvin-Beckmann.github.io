@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-16'
+  last_updated: '2026-12-23'
 papers:
   _Wjx1T0AAAAJ:2osOgNQ5qMEC:
     citations: 0
@@ -10,12 +10,12 @@ papers:
     title: edaBits in the Exponent (edaBitE) and Issuer-Hiding Blind Signatures from ML-DSA and VOLE-in-the-Head
     year: '2026'
   _Wjx1T0AAAAJ:d1gkVwhDpl0C:
-    citations: 8
+    citations: 9
     title: Concretely Efficient Blind Signatures Based on VOLE-in-the-Head Proofs and the MAYO Trapdoor.
     year: '2026'
   _Wjx1T0AAAAJ:u-x6o8ySG0sC:
     citations: 1
-    title: "qFALL\u2013rapid prototyping of lattice-based cryptography"
+    title: "qFALL\u2013Rapid Prototyping of Lattice-based Cryptography"
     year: '2026'
   _Wjx1T0AAAAJ:u5HHmVD_uO8C:
     citations: 4
